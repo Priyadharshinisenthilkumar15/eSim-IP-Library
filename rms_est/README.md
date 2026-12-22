@@ -6,7 +6,7 @@ An 8-bit streaming RMS estimator implemented in Verilog. It centres unsigned sam
 
 ## Block Diagram
 
-![RMS estimator architecture](images/block_diagram.png)
+![RMS estimator architecture](images/Block_Diagram.png)
 
 ## Ports
 
