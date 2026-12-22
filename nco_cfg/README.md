@@ -4,6 +4,10 @@
 
 This Verilog IP implements a configurable numerically controlled oscillator using a phase accumulator and a quarter-wave sine lookup table. A 16-bit frequency control word controls the output frequency. The design provides an 8-bit offset-binary sine output, a square wave and an accumulator overflow indication. The accumulator width is parameterised and defaults to 24 bits.
 
+## Block Diagram
+
+![NCO Block Diagram](images/block_diagram.png)
+
 ## Ports
 
 | Port | Direction | Width | Description |
