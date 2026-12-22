@@ -1,0 +1,4 @@
+cd "C:\Users\user\eSim-Workspace\rms_est"
+iverilog -o rms.vvp rms_est.v tb_rms_est.v
+vvp rms.vvp
+gtkwave rms_est.vcd
