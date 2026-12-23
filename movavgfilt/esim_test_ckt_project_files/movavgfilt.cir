@@ -1,0 +1,40 @@
+.title KiCad schematic
+U7 Net-_U7-Pad1_ Net-_U15-Pad7_ adc_bridge_1
+U6 Net-_U6-Pad1_ Net-_U15-Pad6_ adc_bridge_1
+U5 Net-_U5-Pad1_ Net-_U15-Pad5_ adc_bridge_1
+U8 Net-_U8-Pad1_ Net-_U15-Pad8_ adc_bridge_1
+Vv8 Net-_U8-Pad1_ GND pwl(0 0 95n 0 96n 5 105n 5 106n 0 125n 0 126n 5 145n 5 146n 0)
+Vv7 Net-_U7-Pad1_ GND pwl(0 0 95n 0 96n 5 105n 5 106n 0)
+Vv9 Net-_U9-Pad1_ GND pwl(0 0 105n 0 106n 5 125n 5 126n 0)
+U10 Net-_U10-Pad1_ Net-_U10-Pad2_ adc_bridge_1
+U9 Net-_U9-Pad1_ Net-_U15-Pad9_ adc_bridge_1
+U11 Net-_U11-Pad1_ Net-_U11-Pad2_ adc_bridge_1
+U2 Net-_U2-Pad1_ Net-_U15-Pad2_ adc_bridge_1
+U1 Net-_U1-Pad1_ Net-_U1-Pad2_ adc_bridge_1
+U3 Net-_U3-Pad1_ Net-_U15-Pad3_ adc_bridge_1
+Vv5 Net-_U5-Pad1_ GND dc 5
+Vv6 Net-_U6-Pad1_ GND dc 0
+Vv4 Net-_U4-Pad1_ GND dc 0
+U4 Net-_U4-Pad1_ Net-_U15-Pad4_ adc_bridge_1
+Vv1 Net-_U1-Pad1_ GND pulse(0 5 0 1n 1n 5n 10n)
+Vv3 Net-_U3-Pad1_ GND pwl(0 0 65n 0 66n 5)
+Vv2 Net-_U2-Pad1_ GND pwl(0 5 55n 5 56n 0)
+U14 Net-_U14-Pad1_ Net-_U14-Pad2_ adc_bridge_1
+U20 Net-_U15-Pad19_ /dout3 dac_bridge_1
+U18 Net-_U15-Pad17_ /dout5 dac_bridge_1
+U17 Net-_U15-Pad16_ /dout6 dac_bridge_1
+U16 Net-_U15-Pad15_ /dout7 dac_bridge_1
+U19 Net-_U15-Pad18_ /dout4 dac_bridge_1
+Vv14 Net-_U14-Pad1_ GND dc 0
+Vv13 Net-_U13-Pad1_ GND pwl(0 0 65n 0 66n 5 75n 5 76n 0 85n 0 86n 5 95n 5 96n 0 105n 0 106n 5 115n 5 116n 0 125n 0 126n 5 135n 5 136n 0)
+U13 Net-_U13-Pad1_ Net-_U13-Pad2_ adc_bridge_1
+U12 Net-_U12-Pad1_ Net-_U12-Pad2_ adc_bridge_1
+Vv10 Net-_U10-Pad1_ GND pwl(0 0 75n 0 76n 5 95n 5 96n 0 105n 0 106n 5 125n 5 126n 0 135n 0 136n 5 145n 5 146n 0)
+Vv11 Net-_U11-Pad1_ GND pwl(0 0 65n 0 66n 5 75n 5 76n 0 85n 0 86n 5 105n 5 106n 0 115n 0 116n 5 125n 5 126n 0)
+Vv12 Net-_U12-Pad1_ GND pwl(0 0 75n 0 76n 5 95n 5 96n 0 115n 0 116n 5 135n 5 136n 0)
+U15 Net-_U1-Pad2_ Net-_U15-Pad2_ Net-_U15-Pad3_ Net-_U15-Pad4_ Net-_U15-Pad5_ Net-_U15-Pad6_ Net-_U15-Pad7_ Net-_U15-Pad8_ Net-_U15-Pad9_ Net-_U10-Pad2_ Net-_U11-Pad2_ Net-_U12-Pad2_ Net-_U13-Pad2_ Net-_U14-Pad2_ Net-_U15-Pad15_ Net-_U15-Pad16_ Net-_U15-Pad17_ Net-_U15-Pad18_ Net-_U15-Pad19_ Net-_U15-Pad20_ Net-_U15-Pad21_ Net-_U15-Pad22_ Net-_U15-Pad23_ movavgfilt
+U22 Net-_U15-Pad21_ /dout1 dac_bridge_1
+U24 Net-_U15-Pad23_ /valid dac_bridge_1
+U23 Net-_U15-Pad22_ /dout0 dac_bridge_1
+U21 Net-_U15-Pad20_ /dout2 dac_bridge_1
+.end

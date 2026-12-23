@@ -1,0 +1,121 @@
+.title kicad schematic
+
+* u7 net-_u7-pad1_ net-_u15-pad7_ adc_bridge_1
+* u6 net-_u6-pad1_ net-_u15-pad6_ adc_bridge_1
+* u5 net-_u5-pad1_ net-_u15-pad5_ adc_bridge_1
+* u8 net-_u8-pad1_ net-_u15-pad8_ adc_bridge_1
+vv8 net-_u8-pad1_ gnd pwl(0 0 95n 0 96n 5 105n 5 106n 0 125n 0 126n 5 145n 5 146n 0)
+vv7 net-_u7-pad1_ gnd pwl(0 0 95n 0 96n 5 105n 5 106n 0)
+vv9 net-_u9-pad1_ gnd pwl(0 0 105n 0 106n 5 125n 5 126n 0)
+* u10 net-_u10-pad1_ net-_u10-pad2_ adc_bridge_1
+* u9 net-_u9-pad1_ net-_u15-pad9_ adc_bridge_1
+* u11 net-_u11-pad1_ net-_u11-pad2_ adc_bridge_1
+* u2 net-_u2-pad1_ net-_u15-pad2_ adc_bridge_1
+* u1 net-_u1-pad1_ net-_u1-pad2_ adc_bridge_1
+* u3 net-_u3-pad1_ net-_u15-pad3_ adc_bridge_1
+vv5 net-_u5-pad1_ gnd  dc 5
+vv6 net-_u6-pad1_ gnd  dc 0
+vv4 net-_u4-pad1_ gnd  dc 0
+* u4 net-_u4-pad1_ net-_u15-pad4_ adc_bridge_1
+vv1 net-_u1-pad1_ gnd pulse(0 5 0 1n 1n 5n 10n)
+vv3 net-_u3-pad1_ gnd pwl(0 0 65n 0 66n 5)
+vv2 net-_u2-pad1_ gnd pwl(0 5 55n 5 56n 0)
+* u14 net-_u14-pad1_ net-_u14-pad2_ adc_bridge_1
+* u20 net-_u15-pad19_ /dout3 dac_bridge_1
+* u18 net-_u15-pad17_ /dout5 dac_bridge_1
+* u17 net-_u15-pad16_ /dout6 dac_bridge_1
+* u16 net-_u15-pad15_ /dout7 dac_bridge_1
+* u19 net-_u15-pad18_ /dout4 dac_bridge_1
+vv14 net-_u14-pad1_ gnd  dc 0
+vv13 net-_u13-pad1_ gnd pwl(0 0 65n 0 66n 5 75n 5 76n 0 85n 0 86n 5 95n 5 96n 0 105n 0 106n 5 115n 5 116n 0 125n 0 126n 5 135n 5 136n 0)
+* u13 net-_u13-pad1_ net-_u13-pad2_ adc_bridge_1
+* u12 net-_u12-pad1_ net-_u12-pad2_ adc_bridge_1
+vv10 net-_u10-pad1_ gnd pwl(0 0 75n 0 76n 5 95n 5 96n 0 105n 0 106n 5 125n 5 126n 0 135n 0 136n 5 145n 5 146n 0)
+vv11 net-_u11-pad1_ gnd pwl(0 0 65n 0 66n 5 75n 5 76n 0 85n 0 86n 5 105n 5 106n 0 115n 0 116n 5 125n 5 126n 0)
+vv12 net-_u12-pad1_ gnd pwl(0 0 75n 0 76n 5 95n 5 96n 0 115n 0 116n 5 135n 5 136n 0)
+* u15 net-_u1-pad2_ net-_u15-pad2_ net-_u15-pad3_ net-_u15-pad4_ net-_u15-pad5_ net-_u15-pad6_ net-_u15-pad7_ net-_u15-pad8_ net-_u15-pad9_ net-_u10-pad2_ net-_u11-pad2_ net-_u12-pad2_ net-_u13-pad2_ net-_u14-pad2_ net-_u15-pad15_ net-_u15-pad16_ net-_u15-pad17_ net-_u15-pad18_ net-_u15-pad19_ net-_u15-pad20_ net-_u15-pad21_ net-_u15-pad22_ net-_u15-pad23_ movavgfilt
+* u22 net-_u15-pad21_ /dout1 dac_bridge_1
+* u24 net-_u15-pad23_ /valid dac_bridge_1
+* u23 net-_u15-pad22_ /dout0 dac_bridge_1
+* u21 net-_u15-pad20_ /dout2 dac_bridge_1
+a1 [net-_u7-pad1_ ] [net-_u15-pad7_ ] u7
+a2 [net-_u6-pad1_ ] [net-_u15-pad6_ ] u6
+a3 [net-_u5-pad1_ ] [net-_u15-pad5_ ] u5
+a4 [net-_u8-pad1_ ] [net-_u15-pad8_ ] u8
+a5 [net-_u10-pad1_ ] [net-_u10-pad2_ ] u10
+a6 [net-_u9-pad1_ ] [net-_u15-pad9_ ] u9
+a7 [net-_u11-pad1_ ] [net-_u11-pad2_ ] u11
+a8 [net-_u2-pad1_ ] [net-_u15-pad2_ ] u2
+a9 [net-_u1-pad1_ ] [net-_u1-pad2_ ] u1
+a10 [net-_u3-pad1_ ] [net-_u15-pad3_ ] u3
+a11 [net-_u4-pad1_ ] [net-_u15-pad4_ ] u4
+a12 [net-_u14-pad1_ ] [net-_u14-pad2_ ] u14
+a13 [net-_u15-pad19_ ] [/dout3 ] u20
+a14 [net-_u15-pad17_ ] [/dout5 ] u18
+a15 [net-_u15-pad16_ ] [/dout6 ] u17
+a16 [net-_u15-pad15_ ] [/dout7 ] u16
+a17 [net-_u15-pad18_ ] [/dout4 ] u19
+a18 [net-_u13-pad1_ ] [net-_u13-pad2_ ] u13
+a19 [net-_u12-pad1_ ] [net-_u12-pad2_ ] u12
+a20 [net-_u1-pad2_ ] [net-_u15-pad2_ ] [net-_u15-pad3_ ] [net-_u15-pad4_ net-_u15-pad5_ net-_u15-pad6_ ] [net-_u15-pad7_ net-_u15-pad8_ net-_u15-pad9_ net-_u10-pad2_ net-_u11-pad2_ net-_u12-pad2_ net-_u13-pad2_ net-_u14-pad2_ ] [net-_u15-pad15_ net-_u15-pad16_ net-_u15-pad17_ net-_u15-pad18_ net-_u15-pad19_ net-_u15-pad20_ net-_u15-pad21_ net-_u15-pad22_ ] [net-_u15-pad23_ ] u15
+a21 [net-_u15-pad21_ ] [/dout1 ] u22
+a22 [net-_u15-pad23_ ] [/valid ] u24
+a23 [net-_u15-pad22_ ] [/dout0 ] u23
+a24 [net-_u15-pad20_ ] [/dout2 ] u21
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u7 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u6 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u5 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u8 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u10 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u9 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u11 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u1 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u3 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u4 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u14 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u20 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u18 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u17 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u16 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u19 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u13 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u12 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             movavgfilt, Ngspice Name: movavgfilt
+.model u15 movavgfilt(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u22 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u24 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u23 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u21 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+.tran 1e-09 200e-09 0e-00
+
+* Control Statements 
+.control
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+.endc
+.end
