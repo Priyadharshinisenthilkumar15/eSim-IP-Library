@@ -1,0 +1,176 @@
+.title kicad schematic
+
+* u8 net-_u8-pad1_ net-_u14-pad14_ adc_bridge_1
+* u7 net-_u7-pad1_ net-_u14-pad13_ adc_bridge_1
+* u9 net-_u9-pad1_ net-_u14-pad15_ adc_bridge_1
+vv5 net-_u5-pad1_ gnd pwl(0 0 4050n 0 4051n 3.3 5350n 3.3 5351n 0)
+vv6 net-_u6-pad1_ gnd pwl(0 0 350n 0 351n 3.3 1950n 3.3 1951n 0)
+vv7 net-_u7-pad1_ gnd pulse(0 3.3 1150n 1n 1n 800n 1600n)
+* u6 net-_u6-pad1_ net-_u14-pad12_ adc_bridge_1
+* u4 net-_u4-pad1_ net-_u14-pad4_ adc_bridge_1
+* u5 net-_u5-pad1_ net-_u14-pad7_ adc_bridge_1
+vv4 net-_u4-pad1_ gnd pwl(0 0 4550n 0 4551n 3.3 4750n 3.3 4751n 0 4950n 0 4951n 3.3 5050n 3.3 5051n 0 5150n 0 5151n 3.3 5250n 3.3 5251n 0)
+vv3 net-_u3-pad1_ gnd pwl(0 0 2050n 0 2051n 3.3 7650n 3.3 7651n 0)
+* u3 net-_u3-pad1_ net-_u14-pad3_ adc_bridge_1
+* u1 net-_u1-pad1_ net-_u1-pad2_ adc_bridge_1
+* u2 net-_u2-pad1_ net-_u14-pad2_ adc_bridge_1
+vv2 net-_u2-pad1_ gnd pwl(0 3.3 250n 3.3 251n 0)
+vv1 net-_u1-pad1_ gnd pulse(0 3.3 0 1n 1n 49n 100n)
+vv12 net-_u12-pad1_ gnd pwl(0 0 650n 0 651n 3.3 1950n 3.3 1951n 0)
+vv13 net-_u13-pad1_ gnd  dc 3.3
+vv10 net-_u10-pad1_ gnd pulse(0 3.3 450n 1n 1n 100n 200n)
+vv8 net-_u8-pad1_ gnd pulse(0 3.3 750n 1n 1n 400n 800n)
+vv9 net-_u9-pad1_ gnd pulse(0 3.3 550n 1n 1n 200n 400n)
+vv11 net-_u11-pad1_ gnd pwl(0 0 750n 0 751n 3.3 850n 3.3 851n 0 950n 0 951n 3.3 1050n 3.3 1051n 0 1250n 0 1251n 3.3 1450n 3.3 1451n 0)
+* u10 net-_u10-pad1_ net-_u10-pad2_ adc_bridge_1
+* u11 net-_u11-pad1_ net-_u11-pad2_ adc_bridge_1
+* u12 net-_u12-pad1_ net-_u12-pad2_ adc_bridge_1
+* u38 gnd net-_u14-pad24_ adc_bridge_1
+* u13 net-_u13-pad1_ net-_u13-pad2_ adc_bridge_1
+* u27 net-_u14-pad45_ /y8 dac_bridge_1
+* u31 net-_u14-pad49_ /y4 dac_bridge_1
+* u30 net-_u14-pad48_ /y5 dac_bridge_1
+* u28 net-_u14-pad46_ /y7 dac_bridge_1
+* u29 net-_u14-pad47_ /y6 dac_bridge_1
+* u33 net-_u14-pad51_ /y2 dac_bridge_1
+* u14 net-_u1-pad2_ net-_u14-pad2_ net-_u14-pad3_ net-_u14-pad4_ net-_u14-pad4_ net-_u14-pad4_ net-_u14-pad7_ net-_u14-pad24_ net-_u14-pad24_ net-_u14-pad24_ net-_u14-pad24_ net-_u14-pad12_ net-_u14-pad13_ net-_u14-pad14_ net-_u14-pad15_ net-_u10-pad2_ net-_u11-pad2_ net-_u11-pad2_ net-_u11-pad2_ net-_u12-pad2_ net-_u14-pad24_ net-_u14-pad24_ net-_u14-pad24_ net-_u14-pad24_ net-_u13-pad2_ net-_u13-pad2_ net-_u14-pad24_ net-_u14-pad24_ net-_u13-pad2_ net-_u14-pad24_ net-_u14-pad24_ net-_u14-pad24_ net-_u14-pad33_ net-_u14-pad34_ net-_u14-pad35_ net-_u14-pad36_ net-_u14-pad37_ net-_u14-pad38_ net-_u14-pad39_ net-_u14-pad40_ net-_u14-pad41_ net-_u14-pad42_ net-_u14-pad43_ net-_u14-pad44_ net-_u14-pad45_ net-_u14-pad46_ net-_u14-pad47_ net-_u14-pad48_ net-_u14-pad49_ net-_u14-pad50_ net-_u14-pad51_ net-_u14-pad52_ net-_u14-pad53_ net-_u14-pad54_ net-_u14-pad55_ matched_filter
+* u32 net-_u14-pad50_ /y3 dac_bridge_1
+* u37 net-_u14-pad55_ /peak_flag dac_bridge_1
+* u34 net-_u14-pad52_ /y1 dac_bridge_1
+* u35 net-_u14-pad53_ /y0 dac_bridge_1
+* u36 net-_u14-pad54_ /match_detect dac_bridge_1
+* u22 net-_u14-pad40_ /y13 dac_bridge_1
+* u25 net-_u14-pad43_ /y10 dac_bridge_1
+* u23 net-_u14-pad41_ /y12 dac_bridge_1
+* u26 net-_u14-pad44_ /y9 dac_bridge_1
+* u24 net-_u14-pad42_ /y11 dac_bridge_1
+* u21 net-_u14-pad39_ /y14 dac_bridge_1
+* u17 net-_u14-pad35_ /y18 dac_bridge_1
+* u18 net-_u14-pad36_ /y17 dac_bridge_1
+* u15 net-_u14-pad33_ /out_valid dac_bridge_1
+* u16 net-_u14-pad34_ /y19 dac_bridge_1
+* u19 net-_u14-pad37_ /y16 dac_bridge_1
+* u20 net-_u14-pad38_ /y15 dac_bridge_1
+a1 [net-_u8-pad1_ ] [net-_u14-pad14_ ] u8
+a2 [net-_u7-pad1_ ] [net-_u14-pad13_ ] u7
+a3 [net-_u9-pad1_ ] [net-_u14-pad15_ ] u9
+a4 [net-_u6-pad1_ ] [net-_u14-pad12_ ] u6
+a5 [net-_u4-pad1_ ] [net-_u14-pad4_ ] u4
+a6 [net-_u5-pad1_ ] [net-_u14-pad7_ ] u5
+a7 [net-_u3-pad1_ ] [net-_u14-pad3_ ] u3
+a8 [net-_u1-pad1_ ] [net-_u1-pad2_ ] u1
+a9 [net-_u2-pad1_ ] [net-_u14-pad2_ ] u2
+a10 [net-_u10-pad1_ ] [net-_u10-pad2_ ] u10
+a11 [net-_u11-pad1_ ] [net-_u11-pad2_ ] u11
+a12 [net-_u12-pad1_ ] [net-_u12-pad2_ ] u12
+a13 [gnd ] [net-_u14-pad24_ ] u38
+a14 [net-_u13-pad1_ ] [net-_u13-pad2_ ] u13
+a15 [net-_u14-pad45_ ] [/y8 ] u27
+a16 [net-_u14-pad49_ ] [/y4 ] u31
+a17 [net-_u14-pad48_ ] [/y5 ] u30
+a18 [net-_u14-pad46_ ] [/y7 ] u28
+a19 [net-_u14-pad47_ ] [/y6 ] u29
+a20 [net-_u14-pad51_ ] [/y2 ] u33
+a21 [net-_u1-pad2_ ] [net-_u14-pad2_ ] [net-_u14-pad3_ ] [net-_u14-pad4_ net-_u14-pad4_ net-_u14-pad4_ net-_u14-pad7_ net-_u14-pad24_ net-_u14-pad24_ net-_u14-pad24_ net-_u14-pad24_ ] [net-_u14-pad12_ ] [net-_u14-pad13_ net-_u14-pad14_ net-_u14-pad15_ net-_u10-pad2_ ] [net-_u11-pad2_ net-_u11-pad2_ net-_u11-pad2_ net-_u12-pad2_ net-_u14-pad24_ net-_u14-pad24_ net-_u14-pad24_ net-_u14-pad24_ ] [net-_u13-pad2_ net-_u13-pad2_ net-_u14-pad24_ net-_u14-pad24_ net-_u13-pad2_ net-_u14-pad24_ net-_u14-pad24_ net-_u14-pad24_ ] [net-_u14-pad33_ ] [net-_u14-pad34_ net-_u14-pad35_ net-_u14-pad36_ net-_u14-pad37_ net-_u14-pad38_ net-_u14-pad39_ net-_u14-pad40_ net-_u14-pad41_ net-_u14-pad42_ net-_u14-pad43_ net-_u14-pad44_ net-_u14-pad45_ net-_u14-pad46_ net-_u14-pad47_ net-_u14-pad48_ net-_u14-pad49_ net-_u14-pad50_ net-_u14-pad51_ net-_u14-pad52_ net-_u14-pad53_ ] [net-_u14-pad54_ ] [net-_u14-pad55_ ] u14
+a22 [net-_u14-pad50_ ] [/y3 ] u32
+a23 [net-_u14-pad55_ ] [/peak_flag ] u37
+a24 [net-_u14-pad52_ ] [/y1 ] u34
+a25 [net-_u14-pad53_ ] [/y0 ] u35
+a26 [net-_u14-pad54_ ] [/match_detect ] u36
+a27 [net-_u14-pad40_ ] [/y13 ] u22
+a28 [net-_u14-pad43_ ] [/y10 ] u25
+a29 [net-_u14-pad41_ ] [/y12 ] u23
+a30 [net-_u14-pad44_ ] [/y9 ] u26
+a31 [net-_u14-pad42_ ] [/y11 ] u24
+a32 [net-_u14-pad39_ ] [/y14 ] u21
+a33 [net-_u14-pad35_ ] [/y18 ] u17
+a34 [net-_u14-pad36_ ] [/y17 ] u18
+a35 [net-_u14-pad33_ ] [/out_valid ] u15
+a36 [net-_u14-pad34_ ] [/y19 ] u16
+a37 [net-_u14-pad37_ ] [/y16 ] u19
+a38 [net-_u14-pad38_ ] [/y15 ] u20
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u8 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u7 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u9 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u6 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u4 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u5 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u3 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u1 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u10 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u11 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u12 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u38 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u13 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u27 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u31 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u30 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u28 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u29 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u33 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             matched_filter, Ngspice Name: matched_filter
+.model u14 matched_filter(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u32 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u37 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u34 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u35 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u36 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u22 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u25 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u23 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u26 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u24 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u21 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u17 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u18 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u15 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u16 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u19 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u20 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+.tran 10e-09 8e-06 0e-00
+
+* Control Statements 
+.control
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+.endc
+.end

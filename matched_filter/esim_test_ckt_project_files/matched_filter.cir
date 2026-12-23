@@ -1,0 +1,53 @@
+.title KiCad schematic
+U8 Net-_U8-Pad1_ Net-_U14-Pad14_ adc_bridge_1
+U7 Net-_U7-Pad1_ Net-_U14-Pad13_ adc_bridge_1
+U9 Net-_U9-Pad1_ Net-_U14-Pad15_ adc_bridge_1
+Vv5 Net-_U5-Pad1_ GND pwl(0 0 4050n 0 4051n 3.3 5350n 3.3 5351n 0)
+Vv6 Net-_U6-Pad1_ GND pwl(0 0 350n 0 351n 3.3 1950n 3.3 1951n 0)
+Vv7 Net-_U7-Pad1_ GND pulse(0 3.3 1150n 1n 1n 800n 1600n)
+U6 Net-_U6-Pad1_ Net-_U14-Pad12_ adc_bridge_1
+U4 Net-_U4-Pad1_ Net-_U14-Pad4_ adc_bridge_1
+U5 Net-_U5-Pad1_ Net-_U14-Pad7_ adc_bridge_1
+Vv4 Net-_U4-Pad1_ GND pwl(0 0 4550n 0 4551n 3.3 4750n 3.3 4751n 0 4950n 0 4951n 3.3 5050n 3.3 5051n 0 5150n 0 5151n 3.3 5250n 3.3 5251n 0)
+Vv3 Net-_U3-Pad1_ GND pwl(0 0 2050n 0 2051n 3.3 7650n 3.3 7651n 0)
+U3 Net-_U3-Pad1_ Net-_U14-Pad3_ adc_bridge_1
+U1 Net-_U1-Pad1_ Net-_U1-Pad2_ adc_bridge_1
+U2 Net-_U2-Pad1_ Net-_U14-Pad2_ adc_bridge_1
+Vv2 Net-_U2-Pad1_ GND pwl(0 3.3 250n 3.3 251n 0)
+Vv1 Net-_U1-Pad1_ GND pulse(0 3.3 0 1n 1n 49n 100n)
+Vv12 Net-_U12-Pad1_ GND pwl(0 0 650n 0 651n 3.3 1950n 3.3 1951n 0)
+Vv13 Net-_U13-Pad1_ GND dc 3.3
+Vv10 Net-_U10-Pad1_ GND pulse(0 3.3 450n 1n 1n 100n 200n)
+Vv8 Net-_U8-Pad1_ GND pulse(0 3.3 750n 1n 1n 400n 800n)
+Vv9 Net-_U9-Pad1_ GND pulse(0 3.3 550n 1n 1n 200n 400n)
+Vv11 Net-_U11-Pad1_ GND pwl(0 0 750n 0 751n 3.3 850n 3.3 851n 0 950n 0 951n 3.3 1050n 3.3 1051n 0 1250n 0 1251n 3.3 1450n 3.3 1451n 0)
+U10 Net-_U10-Pad1_ Net-_U10-Pad2_ adc_bridge_1
+U11 Net-_U11-Pad1_ Net-_U11-Pad2_ adc_bridge_1
+U12 Net-_U12-Pad1_ Net-_U12-Pad2_ adc_bridge_1
+U38 GND Net-_U14-Pad24_ adc_bridge_1
+U13 Net-_U13-Pad1_ Net-_U13-Pad2_ adc_bridge_1
+U27 Net-_U14-Pad45_ /y8 dac_bridge_1
+U31 Net-_U14-Pad49_ /y4 dac_bridge_1
+U30 Net-_U14-Pad48_ /y5 dac_bridge_1
+U28 Net-_U14-Pad46_ /y7 dac_bridge_1
+U29 Net-_U14-Pad47_ /y6 dac_bridge_1
+U33 Net-_U14-Pad51_ /y2 dac_bridge_1
+U14 Net-_U1-Pad2_ Net-_U14-Pad2_ Net-_U14-Pad3_ Net-_U14-Pad4_ Net-_U14-Pad4_ Net-_U14-Pad4_ Net-_U14-Pad7_ Net-_U14-Pad24_ Net-_U14-Pad24_ Net-_U14-Pad24_ Net-_U14-Pad24_ Net-_U14-Pad12_ Net-_U14-Pad13_ Net-_U14-Pad14_ Net-_U14-Pad15_ Net-_U10-Pad2_ Net-_U11-Pad2_ Net-_U11-Pad2_ Net-_U11-Pad2_ Net-_U12-Pad2_ Net-_U14-Pad24_ Net-_U14-Pad24_ Net-_U14-Pad24_ Net-_U14-Pad24_ Net-_U13-Pad2_ Net-_U13-Pad2_ Net-_U14-Pad24_ Net-_U14-Pad24_ Net-_U13-Pad2_ Net-_U14-Pad24_ Net-_U14-Pad24_ Net-_U14-Pad24_ Net-_U14-Pad33_ Net-_U14-Pad34_ Net-_U14-Pad35_ Net-_U14-Pad36_ Net-_U14-Pad37_ Net-_U14-Pad38_ Net-_U14-Pad39_ Net-_U14-Pad40_ Net-_U14-Pad41_ Net-_U14-Pad42_ Net-_U14-Pad43_ Net-_U14-Pad44_ Net-_U14-Pad45_ Net-_U14-Pad46_ Net-_U14-Pad47_ Net-_U14-Pad48_ Net-_U14-Pad49_ Net-_U14-Pad50_ Net-_U14-Pad51_ Net-_U14-Pad52_ Net-_U14-Pad53_ Net-_U14-Pad54_ Net-_U14-Pad55_ matched_filter
+U32 Net-_U14-Pad50_ /y3 dac_bridge_1
+U37 Net-_U14-Pad55_ /peak_flag dac_bridge_1
+U34 Net-_U14-Pad52_ /y1 dac_bridge_1
+U35 Net-_U14-Pad53_ /y0 dac_bridge_1
+U36 Net-_U14-Pad54_ /match_detect dac_bridge_1
+U22 Net-_U14-Pad40_ /y13 dac_bridge_1
+U25 Net-_U14-Pad43_ /y10 dac_bridge_1
+U23 Net-_U14-Pad41_ /y12 dac_bridge_1
+U26 Net-_U14-Pad44_ /y9 dac_bridge_1
+U24 Net-_U14-Pad42_ /y11 dac_bridge_1
+U21 Net-_U14-Pad39_ /y14 dac_bridge_1
+U17 Net-_U14-Pad35_ /y18 dac_bridge_1
+U18 Net-_U14-Pad36_ /y17 dac_bridge_1
+U15 Net-_U14-Pad33_ /out_valid dac_bridge_1
+U16 Net-_U14-Pad34_ /y19 dac_bridge_1
+U19 Net-_U14-Pad37_ /y16 dac_bridge_1
+U20 Net-_U14-Pad38_ /y15 dac_bridge_1
+.end
