@@ -1,0 +1,21 @@
+.title KiCad schematic
+U13 GND Net-_U1-Pad10_ adc_bridge_1
+Vv5 Net-_U5-Pad1_ GND dc 5
+U5 Net-_U5-Pad1_ Net-_U1-Pad16_ adc_bridge_1
+U6 Net-_U6-Pad1_ Net-_U1-Pad4_ adc_bridge_1
+U4 Net-_U4-Pad1_ Net-_U1-Pad3_ adc_bridge_1
+U3 Net-_U3-Pad1_ Net-_U1-Pad2_ adc_bridge_1
+U2 Net-_U2-Pad1_ Net-_U1-Pad1_ adc_bridge_1
+Vv3 Net-_U4-Pad1_ GND dc 5
+Vv2 Net-_U3-Pad1_ GND pulse(0 5 2u 1n 1n 1 2)
+Vv4 Net-_U6-Pad1_ GND dc 0
+Vv1 Net-_U2-Pad1_ GND pulse(0 5 0 1n 1n 499n 1u)
+R4 Net-_R4-Pad1_ /l2 10k
+R5 Net-_R5-Pad1_ /l1 10k
+R6 Net-_R6-Pad1_ /l0 10k
+U1 Net-_U1-Pad1_ Net-_U1-Pad2_ Net-_U1-Pad3_ Net-_U1-Pad4_ Net-_U1-Pad10_ Net-_U1-Pad10_ Net-_U1-Pad16_ Net-_U1-Pad10_ Net-_U1-Pad16_ Net-_U1-Pad10_ Net-_U1-Pad10_ Net-_U1-Pad10_ Net-_U1-Pad10_ Net-_U1-Pad10_ Net-_U1-Pad10_ Net-_U1-Pad16_ Net-_U1-Pad16_ Net-_U1-Pad16_ Net-_U1-Pad16_ Net-_U1-Pad10_ Net-_U1-Pad10_ Net-_U1-Pad10_ Net-_U1-Pad10_ Net-_U1-Pad16_ Net-_U1-Pad10_ Net-_U1-Pad16_ Net-_U1-Pad10_ Net-_U1-Pad10_ Net-_U1-Pad10_ Net-_U1-Pad10_ Net-_U1-Pad10_ Net-_U1-Pad10_ Net-_U1-Pad16_ Net-_U1-Pad10_ Net-_U1-Pad16_ Net-_U1-Pad10_ Net-_U1-Pad10_ Net-_U1-Pad10_ Net-_U1-Pad16_ Net-_U1-Pad16_ Net-_U1-Pad41_ Net-_U1-Pad42_ Net-_U1-Pad43_ Net-_U1-Pad44_ Net-_U1-Pad45_ Net-_U1-Pad46_ pwm_deadtime
+U7 Net-_U1-Pad41_ Net-_U1-Pad42_ Net-_U1-Pad43_ Net-_U1-Pad44_ Net-_U1-Pad45_ Net-_U1-Pad46_ Net-_R1-Pad1_ Net-_R2-Pad1_ Net-_R3-Pad1_ Net-_R4-Pad1_ Net-_R5-Pad1_ Net-_R6-Pad1_ dac_bridge_6
+R1 Net-_R1-Pad1_ /h2 10k
+R2 Net-_R2-Pad1_ /h1 10k
+R3 Net-_R3-Pad1_ /h0 10k
+.end

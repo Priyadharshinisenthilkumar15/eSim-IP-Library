@@ -1,0 +1,8 @@
+Annotated resistor as R1.
+Annotated resistor as R2.
+Annotated resistor as R3.
+Annotated resistor as R4.
+Annotated resistor as R5.
+Annotated resistor as R6.
+Annotated dac_bridge_6 as U7.
+Annotation complete.
