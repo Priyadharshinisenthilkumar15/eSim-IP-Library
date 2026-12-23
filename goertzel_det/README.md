@@ -4,7 +4,7 @@
 
 ## Block diagram
 
-![Goertzel detector RTL architecture](images/Block_Diagram.png)
+![Goertzel detector RTL architecture](images/Block_diagram.png)
 
 ## Parameters
 
